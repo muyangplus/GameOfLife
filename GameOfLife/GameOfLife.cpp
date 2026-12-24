@@ -54,8 +54,8 @@ void GameOfLife::edit_mode(bool map[ROWS][COLS]) {
 // 算法修正
 int GameOfLife::getLives(int x, int y, bool map[ROWS][COLS]) {
 	int num = 0;
-	for (int i = max(x, 0); i < min(x + 3, ROWS); i++) {
-		for (int j = max(y, 0); j < min(y + 3, COLS); j++) {
+	for (int i = max(x - 1, 0); i < min(x + 2, ROWS); i++) {
+		for (int j = max(y - 1, 0); j < min(y + 2, COLS); j++) {
 			if (map[i][j]) {
 				num += map[i][j];
 			}
