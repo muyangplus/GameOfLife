@@ -1,0 +1,42 @@
+name: 问题反馈
+description: 编译失败、运行异常或结果不对
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 发生了什么，你期望的结果是什么
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 选择模式……
+        2. 操作……
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 运行模式
+      options:
+        - 随机模式
+        - 自定义模式
+        - 与模式无关
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 环境
+      description: Windows、Visual Studio 和 EasyX 的版本，以及编译配置
+      placeholder: Windows 11，VS 2019，EasyX 版本，Debug x64
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 报错信息或截图
