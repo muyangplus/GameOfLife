@@ -1,5 +1,7 @@
 # GameOfLife
 
+[项目主页](https://www.muyangplus.top/projects/game-of-life/)
+
 **这是 2022 年的早年 C++ 练习项目**，用 EasyX 实现康威生命游戏，在 Visual Studio 2019 中开发。
 
 - 50 × 50 的网格，白色为活细胞，黑色为死细胞
